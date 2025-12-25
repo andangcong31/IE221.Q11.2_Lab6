@@ -1,0 +1,6 @@
+--- THÔNG TIN VIDEO ---
+• File name: demon_slayer.mp4
+• Độ phân giải (Resolution): 1080 x 576
+• Tốc độ khung hình (FPS): 30.00
+• Tổng số frame: 881
+• Thời lượng: 29.37 giây

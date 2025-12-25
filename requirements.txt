@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+opencv-python
+matplotlib
+pydub
+moviepy
+numpy
